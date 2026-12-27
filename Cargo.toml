@@ -6,6 +6,11 @@ description = "Bridges the Grand Pattern system with deep math crates: spectral 
 license = "MIT"
 repository = "https://github.com/SuperInstance/lau-bridge-pattern-math"
 
+homepage = "https://github.com/SuperInstance/lau-bridge-pattern-math"
+documentation = "https://docs.rs/lau-bridge-pattern-math"
+readme = "README.md"
+keywords = ["lau", "bridge", "pattern", "math", "mathematics"]
+categories = ["mathematics", "science"]
 [dependencies]
 nalgebra = "0.33"
 serde = { version = "1", features = ["derive"] }
